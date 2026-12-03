@@ -1,0 +1,1295 @@
+{
+ "event": "Slaget om Bron: Sverige vs Danmark",
+ "updated": "2026-12-03T06:34:31.039Z",
+ "ageYear": 2026,
+ "days": [
+  {
+   "name": "Dag 1",
+   "date": "",
+   "players": {
+    "SWE": [
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     }
+    ],
+    "DEN": [
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     }
+    ]
+   },
+   "matches": [
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      0
+     ],
+     "DEN": [
+      1
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      1
+     ],
+     "DEN": [
+      0
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      2
+     ],
+     "DEN": [
+      3
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      3
+     ],
+     "DEN": [
+      2
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      4
+     ],
+     "DEN": [
+      5
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      5
+     ],
+     "DEN": [
+      4
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      6
+     ],
+     "DEN": [
+      7
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      7
+     ],
+     "DEN": [
+      6
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      0
+     ],
+     "DEN": [
+      0
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      1
+     ],
+     "DEN": [
+      1
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      2
+     ],
+     "DEN": [
+      2
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      3
+     ],
+     "DEN": [
+      3
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      4
+     ],
+     "DEN": [
+      4
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      5
+     ],
+     "DEN": [
+      5
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      6
+     ],
+     "DEN": [
+      6
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      7
+     ],
+     "DEN": [
+      7
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "double",
+     "round": "Doubles",
+     "SWE": [
+      0,
+      1
+     ],
+     "DEN": [
+      0,
+      1
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "double",
+     "round": "Doubles",
+     "SWE": [
+      2,
+      3
+     ],
+     "DEN": [
+      2,
+      3
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "double",
+     "round": "Doubles",
+     "SWE": [
+      4,
+      5
+     ],
+     "DEN": [
+      4,
+      5
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "double",
+     "round": "Doubles",
+     "SWE": [
+      6,
+      7
+     ],
+     "DEN": [
+      6,
+      7
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dag 2",
+   "date": "",
+   "players": {
+    "SWE": [
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     }
+    ],
+    "DEN": [
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     },
+     {
+      "name": "",
+      "born": null
+     }
+    ]
+   },
+   "matches": [
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      0
+     ],
+     "DEN": [
+      1
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      1
+     ],
+     "DEN": [
+      0
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      2
+     ],
+     "DEN": [
+      3
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      3
+     ],
+     "DEN": [
+      2
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      4
+     ],
+     "DEN": [
+      5
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      5
+     ],
+     "DEN": [
+      4
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      6
+     ],
+     "DEN": [
+      7
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 1",
+     "SWE": [
+      7
+     ],
+     "DEN": [
+      6
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      0
+     ],
+     "DEN": [
+      0
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      1
+     ],
+     "DEN": [
+      1
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      2
+     ],
+     "DEN": [
+      2
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      3
+     ],
+     "DEN": [
+      3
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      4
+     ],
+     "DEN": [
+      4
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      5
+     ],
+     "DEN": [
+      5
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      6
+     ],
+     "DEN": [
+      6
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "round": "Singles round 2",
+     "SWE": [
+      7
+     ],
+     "DEN": [
+      7
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "double",
+     "round": "Doubles",
+     "SWE": [
+      0,
+      1
+     ],
+     "DEN": [
+      0,
+      1
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "double",
+     "round": "Doubles",
+     "SWE": [
+      2,
+      3
+     ],
+     "DEN": [
+      2,
+      3
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "double",
+     "round": "Doubles",
+     "SWE": [
+      4,
+      5
+     ],
+     "DEN": [
+      4,
+      5
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    },
+    {
+     "type": "double",
+     "round": "Doubles",
+     "SWE": [
+      6,
+      7
+     ],
+     "DEN": [
+      6,
+      7
+     ],
+     "sets": [
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      },
+      {
+       "SWE": null,
+       "DEN": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
