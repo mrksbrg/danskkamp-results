@@ -1,6 +1,6 @@
 {
  "event": "Slaget om Bron: Sverige vs Danmark",
- "updated": "2026-12-03T08:47:50.898Z",
+ "updated": "2026-12-03T08:48:02.304Z",
  "ageYear": 2026,
  "days": [
   {
@@ -9,70 +9,70 @@
    "players": {
     "SWE": [
      {
-      "name": "",
-      "born": null
+      "name": "Anna Nilsson",
+      "born": 1988
      },
      {
-      "name": "",
-      "born": null
+      "name": "Emma Johansson",
+      "born": 1966
      },
      {
-      "name": "",
-      "born": null
+      "name": "Johan Nilsson",
+      "born": 1975
      },
      {
-      "name": "",
-      "born": null
+      "name": "Gustav Persson",
+      "born": 1988
      },
      {
-      "name": "",
-      "born": null
+      "name": "Nils Persson",
+      "born": 1966
      },
      {
-      "name": "",
-      "born": null
+      "name": "Oskar Lindqvist",
+      "born": 1972
      },
      {
-      "name": "",
-      "born": null
+      "name": "Karin Johansson",
+      "born": 1997
      },
      {
-      "name": "",
-      "born": null
+      "name": "Karin Eriksson",
+      "born": 2005
      }
     ],
     "DEN": [
      {
-      "name": "Isak",
-      "born": null
+      "name": "Jens Jensen",
+      "born": 2005
      },
      {
-      "name": "",
-      "born": null
+      "name": "Sofie Christensen",
+      "born": 1973
      },
      {
-      "name": "",
-      "born": null
+      "name": "Line Christensen",
+      "born": 2001
      },
      {
-      "name": "",
-      "born": null
+      "name": "Sofie Madsen",
+      "born": 1993
      },
      {
-      "name": "",
-      "born": null
+      "name": "Jens Kristensen",
+      "born": 2000
      },
      {
-      "name": "",
-      "born": null
+      "name": "Mikkel Larsen",
+      "born": 2006
      },
      {
-      "name": "",
-      "born": null
+      "name": "Søren Christensen",
+      "born": 1995
      },
      {
-      "name": "",
-      "born": null
+      "name": "Ida Rasmussen",
+      "born": 1997
      }
     ]
    },
@@ -88,22 +88,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 5,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 6,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 10
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 19,
+       "DEN": 21
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -116,22 +117,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 11,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 11,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 4
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 5
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -144,22 +146,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 4,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 5,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 6,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 5
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -172,22 +175,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 8,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 11
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 10,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 12,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -200,22 +204,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 5
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 10,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 12
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 4,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -228,22 +233,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 14,
+       "DEN": 16
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 13,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 11,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -256,22 +262,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 12
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 4,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 4,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -284,22 +291,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 10
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 5,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 17,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 8,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -312,22 +320,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 4
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 10
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 8
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 13
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -340,22 +349,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 18,
+       "DEN": 20
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 7
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 7,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 7
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -368,22 +378,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 16,
+       "DEN": 14
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 4
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 16,
+       "DEN": 18
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 17,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -396,22 +407,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 10,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 8,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 21,
+       "DEN": 19
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 13,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -424,22 +436,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 9
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 21,
+       "DEN": 19
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -452,22 +465,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 6
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 21,
+       "DEN": 19
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 10,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 12,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -480,22 +494,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 13,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 11
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 11
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 7
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -508,22 +523,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 11,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 11
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 17
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 11
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "double",
@@ -538,22 +554,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 13
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 16,
+       "DEN": 18
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 11
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 4
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "double",
@@ -568,22 +585,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 13,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 3
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 8
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 10,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "double",
@@ -598,22 +616,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 6
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 4,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 8
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 7,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "double",
@@ -628,22 +647,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 8,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 6,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 8
       }
-     ]
+     ],
+     "gummiarm": null
     }
    ]
   },
@@ -653,70 +673,70 @@
    "players": {
     "SWE": [
      {
-      "name": "",
-      "born": null
+      "name": "Gustav Svensson",
+      "born": 1974
      },
      {
-      "name": "",
-      "born": null
+      "name": "Karin Johansson",
+      "born": 1984
      },
      {
-      "name": "",
-      "born": null
+      "name": "Anna Karlsson",
+      "born": 1978
      },
      {
-      "name": "",
-      "born": null
+      "name": "Lars Johansson",
+      "born": 1980
      },
      {
-      "name": "",
-      "born": null
+      "name": "Anders Karlsson",
+      "born": 2001
      },
      {
-      "name": "",
-      "born": null
+      "name": "Per Lindqvist",
+      "born": 1977
      },
      {
-      "name": "",
-      "born": null
+      "name": "Per Persson",
+      "born": 2001
      },
      {
-      "name": "",
-      "born": null
+      "name": "Maria Eriksson",
+      "born": 1989
      }
     ],
     "DEN": [
      {
-      "name": "",
-      "born": null
+      "name": "Anders Christensen",
+      "born": 1972
      },
      {
-      "name": "",
-      "born": null
+      "name": "Camilla Larsen",
+      "born": 1967
      },
      {
-      "name": "",
-      "born": null
+      "name": "Frederik Sørensen",
+      "born": 1970
      },
      {
-      "name": "",
-      "born": null
+      "name": "Freja Sørensen",
+      "born": 1965
      },
      {
-      "name": "",
-      "born": null
+      "name": "Signe Hansen",
+      "born": 1988
      },
      {
-      "name": "",
-      "born": null
+      "name": "Frederik Andersen",
+      "born": 2003
      },
      {
-      "name": "",
-      "born": null
+      "name": "Mads Christensen",
+      "born": 1972
      },
      {
-      "name": "",
-      "born": null
+      "name": "Camilla Rasmussen",
+      "born": 1981
      }
     ]
    },
@@ -732,22 +752,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 6
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 11,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 5,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 7
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -760,22 +781,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 7,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 3
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 16,
+       "DEN": 14
       }
-     ]
+     ],
+     "gummiarm": "SWE"
     },
     {
      "type": "single",
@@ -788,22 +810,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 18,
+       "DEN": 16
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 7,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 11
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 7,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -816,22 +839,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 13,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 8
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 13
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 7,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -844,22 +868,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 10
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 11
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 5
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 8
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -872,22 +897,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 12,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 6,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 7,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 13,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -900,22 +926,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 19,
+       "DEN": 17
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 13,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 8
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 11,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -928,22 +955,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 14,
+       "DEN": 16
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 17
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 16,
+       "DEN": 18
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 18,
+       "DEN": 16
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -956,22 +984,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 3,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 14,
+       "DEN": 16
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 18,
+       "DEN": 20
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 19,
+       "DEN": 21
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -984,22 +1013,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 4,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 17,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 11,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 13
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -1012,22 +1042,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 5
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 8,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 6,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 5,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -1040,22 +1071,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 5,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 17
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 20,
+       "DEN": 18
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 13
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -1068,22 +1100,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 5,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 12,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 4
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 8,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -1096,22 +1129,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 8
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 12
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 12
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 6
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -1124,22 +1158,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 10
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 19,
+       "DEN": 17
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "single",
@@ -1152,22 +1187,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 12,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 7
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 17
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 12
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "double",
@@ -1182,22 +1218,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 6,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 21,
+       "DEN": 19
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 17
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 3,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "double",
@@ -1212,22 +1249,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 4,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 3,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 17
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 16,
+       "DEN": 18
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "double",
@@ -1242,22 +1280,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 9,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 12,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 12
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 8,
+       "DEN": 15
       }
-     ]
+     ],
+     "gummiarm": null
     },
     {
      "type": "double",
@@ -1272,22 +1311,23 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 3,
+       "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 9
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 16,
+       "DEN": 14
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 9
       }
-     ]
+     ],
+     "gummiarm": null
     }
    ]
   }
