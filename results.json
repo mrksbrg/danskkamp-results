@@ -1,6 +1,6 @@
 {
  "event": "Slaget om Bron: Sverige vs Danmark",
- "updated": "2026-12-04T19:54:08.237Z",
+ "updated": "2026-12-04T19:54:47.388Z",
  "ageYear": 2026,
  "days": [
   {
@@ -653,11 +653,11 @@
    "players": {
     "SWE": [
      {
-      "name": "",
+      "name": "Jesper Hedlund",
       "born": null
      },
      {
-      "name": "",
+      "name": "Emil Gunnarsson",
       "born": null
      },
      {
