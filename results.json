@@ -1,6 +1,6 @@
 {
  "event": "Slaget om Bron: Sverige vs Danmark",
- "updated": "2026-12-05T12:34:03.279Z",
+ "updated": "2026-12-05T12:34:35.484Z",
  "ageYear": 2026,
  "days": [
   {
@@ -72,7 +72,7 @@
      },
      {
       "name": "Victor Andersen ",
-      "born": null
+      "born": 1990
      }
     ]
    },
