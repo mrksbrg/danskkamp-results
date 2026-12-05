@@ -1,6 +1,6 @@
 {
  "event": "Slaget om Bron: Sverige vs Danmark",
- "updated": "2026-12-05T10:43:29.329Z",
+ "updated": "2026-12-05T10:43:46.853Z",
  "ageYear": 2026,
  "days": [
   {
@@ -38,7 +38,7 @@
      },
      {
       "name": "Håkan Fischer",
-      "born": null
+      "born": 1966
      }
     ],
     "DEN": [
