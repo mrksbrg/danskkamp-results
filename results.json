@@ -1,6 +1,6 @@
 {
  "event": "Slaget om Bron: Sverige vs Danmark",
- "updated": "2026-12-06T18:05:03.930Z",
+ "updated": "2026-12-06T18:05:23.421Z",
  "ageYear": 2026,
  "days": [
   {
@@ -678,7 +678,7 @@
      },
      {
       "name": "Mathieu Blanchet",
-      "born": 1985
+      "born": 1995
      },
      {
       "name": "Johan Tengen ",
@@ -844,16 +844,16 @@
      ],
      "sets": [
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 3
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 16,
+       "DEN": 14
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 2
       },
       {
        "SWE": null,
@@ -876,7 +876,7 @@
        "DEN": 15
       },
       {
-       "SWE": 16,
+       "SWE": 15,
        "DEN": 14
       },
       {
