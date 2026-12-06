@@ -1,6 +1,6 @@
 {
  "event": "Slaget om Bron: Sverige vs Danmark",
- "updated": "2026-12-06T16:33:05.858Z",
+ "updated": "2026-12-06T16:34:42.737Z",
  "ageYear": 2026,
  "days": [
   {
@@ -688,7 +688,7 @@
     "DEN": [
      {
       "name": "Malte Thyregod",
-      "born": null
+      "born": 1996
      },
      {
       "name": "Martin Holdt",
