@@ -1,6 +1,6 @@
 {
  "event": "Slaget om Bron: Sverige vs Danmark",
- "updated": "2026-12-06T14:44:40.107Z",
+ "updated": "2026-12-06T14:44:47.573Z",
  "ageYear": 2026,
  "days": [
   {
@@ -936,8 +936,8 @@
        "DEN": 15
       },
       {
-       "SWE": null,
-       "DEN": null
+       "SWE": 15,
+       "DEN": 4
       },
       {
        "SWE": null,
