@@ -1,6 +1,6 @@
 {
  "event": "Slaget om Bron: Sverige vs Danmark",
- "updated": "2026-12-06T16:35:17.208Z",
+ "updated": "2026-12-06T16:35:40.335Z",
  "ageYear": 2026,
  "days": [
   {
@@ -674,7 +674,7 @@
      },
      {
       "name": "Anders Åkesson",
-      "born": null
+      "born": 1970
      },
      {
       "name": "Mathieu Blanchet",
